@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f6f9;
+    height: 100vh;
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background: #123b4a;
+    color: white;
+    padding: 25px 18px;
+}
+
+.sidebar h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    color: #b8d4dc;
+    margin-bottom: 35px;
+    font-size: 13px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #246477;
+    color: white;
+    cursor: pointer;
+    text-align: left;
+}
+
+.sidebar button:hover {
+    background: #31849a;
+}
+
+#document-list,
+#suggestion-list {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.chat-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+}
+
+header {
+    padding: 15px;
+    border-bottom: 1px solid #dce5e9;
+}
+
+header h1 {
+    color: #123b4a;
+}
+
+header p {
+    color: #71838b;
+    margin-top: 5px;
+}
+
+.chat-box {
+    flex: 1;
+    overflow-y: auto;
+    padding: 25px;
+}
+
+.welcome {
+    text-align: center;
+    margin-top: 100px;
+    color: #123b4a;
+}
+
+.welcome p {
+    margin-top: 12px;
+    color: #71838b;
+}
+
+.message {
+    max-width: 75%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.user-message {
+    background: #d6edf2;
+    margin-left: auto;
+}
+
+.ai-message {
+    background: white;
+    border: 1px solid #dce5e9;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ccd9df;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-area button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #167b8e;
+    color: white;
+    cursor: pointer;
+}
+
+.input-area button:hover {
+    background: #105e70;
+}
+
+.disclaimer {
+    text-align: center;
+    font-size: 11px;
+    color: #87969d;
+    margin-top: 12px;
+}

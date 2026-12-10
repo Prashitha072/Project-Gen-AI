@@ -1,0 +1,90 @@
+Diabetes:
+Diabetes is a condition in which blood glucose levels become too high because the body does not produce enough insulin or cannot use insulin effectively.
+
+Symptoms:
+
+Increased thirst.
+Frequent urination.
+Increased hunger.
+Fatigue.
+Blurred vision.
+Prevention and Management:
+
+Maintain a healthy diet.
+Exercise regularly.
+Monitor blood glucose.
+Follow prescribed medical treatment.
+Hypertension (High Blood Pressure)
+Hypertension occurs when the force of blood against artery walls remains consistently high.
+
+Symptoms:
+
+Often has no noticeable symptoms.
+Severe cases may cause headaches or vision problems.
+Prevention and Management:
+
+Reduce excess salt intake.
+Exercise regularly.
+Maintain a healthy weight.
+Monitor blood pressure.
+Common Cold
+The common cold is a viral infection affecting the nose and throat.
+
+Symptoms:
+
+Sneezing.
+Runny nose.
+Sore throat.
+Cough.
+Mild fever.
+Management:
+
+Get adequate rest.
+Drink fluids.
+Maintain good hygiene.
+Seek medical advice if symptoms worsen.
+Asthma
+Asthma is a chronic condition in which the airways become inflamed and narrowed, making breathing difficult.
+
+Symptoms:
+
+Wheezing.
+Coughing.
+Shortness of breath.
+Chest tightness.
+Management:
+
+Avoid known triggers.
+Follow prescribed inhaler treatment.
+Attend regular medical checkups.
+Anemia
+Anemia is a condition in which the blood has insufficient healthy red blood cells or hemoglobin to carry oxygen effectively.
+
+Symptoms:
+
+Tiredness.
+Weakness.
+Pale skin.
+Dizziness.
+Shortness of breath.
+Prevention and Management:
+
+Eat iron-rich foods.
+Include vitamin B12 and folate sources.
+Seek medical evaluation to identify the cause.
+Malaria
+Malaria is an infectious disease caused by Plasmodium parasites transmitted through infected female Anopheles mosquitoes.
+
+Symptoms:
+
+Fever.
+Chills.
+Sweating.
+Headache.
+Muscle pain.
+Prevention:
+
+Use mosquito nets.
+Apply mosquito repellents.
+Remove stagnant water.
+Seek medical diagnosis and treatment.

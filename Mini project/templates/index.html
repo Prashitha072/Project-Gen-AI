@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediMind AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h2>🩺 MediMind AI</h2>
+            <p class="tagline">Your Healthcare Assistant</p>
+
+            <button onclick="newChat()">+ New Chat</button>
+
+            <div class="sidebar-menu">
+                <button onclick="showDocuments()">📚 Available Documents</button>
+                <button onclick="showSuggestions()">💡 Suggested Questions</button>
+            </div>
+
+            <div id="document-list"></div>
+            <div id="suggestion-list"></div>
+        </aside>
+
+        <main class="chat-area">
+
+            <header>
+                <h1>MediMind AI</h1>
+                <p>Your smart healthcare knowledge assistant</p>
+            </header>
+
+            <section id="chat-box" class="chat-box">
+                <div class="welcome">
+                    <h2>Welcome to MediMind AI!</h2>
+                    <p>Ask me questions about health, nutrition and wellness.</p>
+                </div>
+            </section>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="question"
+                    placeholder="Ask your health-related question..."
+                    onkeydown="if(event.key === 'Enter') sendQuestion()"
+                >
+                <button onclick="sendQuestion()">Send</button>
+            </div>
+
+            <p class="disclaimer">
+                MediMind AI provides educational information, not a medical diagnosis.
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
